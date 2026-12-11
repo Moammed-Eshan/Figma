@@ -35,9 +35,8 @@ Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
 '''
-Home page one
+HOME PAGE
 
-    <!DOCTYPE html>
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
@@ -56,8 +55,8 @@ Home page one
 </body>
 </html>
 
-
-    <!DOCTYPE html>
+REGISTER PAGE
+    
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
@@ -84,7 +83,8 @@ Home page one
 </body>
 </html>
 
-    <!DOCTYPE html>
+SECOND PAGE
+    
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
