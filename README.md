@@ -34,9 +34,8 @@ Link frames to show navigation or interactions.
 Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
-'''
-HOME PAGE
 
+'''
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
@@ -55,14 +54,13 @@ HOME PAGE
 </body>
 </html>
 
-REGISTER PAGE
-    
 <html>
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <meta charset="utf-8" />
 <link rel="stylesheet" href="globals.css">
 <link rel="stylesheet" href="style.css">
+
 </head>
 <body>
 <div class="iphone-pro-max" ><img class="rectangle" src="img/rectangle-4.png" />
@@ -83,7 +81,7 @@ REGISTER PAGE
 </body>
 </html>
 
-SECOND PAGE
+
     
 <html>
 <head>
